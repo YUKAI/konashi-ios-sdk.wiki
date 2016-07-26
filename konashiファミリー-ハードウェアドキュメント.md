@@ -14,3 +14,6 @@
 - [konashi 小型化拡張ボード (YE-EX002)](konashi_mini_manual.pdf)
 - [konashi AC調光拡張ボード (YE-EX003)](YE-EX003.pdf)
 - [konashi Grove拡張ボード (YE-EX004)](YE-EX004.pdf)
+
+# Eagleデータ
+TODO
