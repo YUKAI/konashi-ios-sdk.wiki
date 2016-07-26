@@ -2,15 +2,10 @@
 製品に同梱しているマニュアルのPDFです。
 製品仕様、回路図、パターン図、を含みます。
 
-## konashi
-
-## koshian
-
-## konashi ADC拡張ボード (YE-EX001)
-
-## konashi 小型化拡張ボード (YE-EX002)
-
-## konashi AC調光拡張ボード (YE-EX003)
-
-## konashi Grove拡張ボード (YE-EX004)
-
+- [konashi - フィジカルコンピューティングツールキット (YE-WPC001)](konashi_manual.pdf)
+- [konashi 2.0 - フィジカルコンピューティングツールキット (YE-WPC002)](konashi2_manual.pdf)
+- koshian: [マクニカ Mpression ソリューション サイト](http://www.m-pression.com/ja/solutions/boards/koshian) を参照ください。
+- [konashi ADC拡張ボード (YE-EX001)](YE-EX001.pdf)
+- [konashi 小型化拡張ボード (YE-EX002)](konashi_mini_manual.pdf)
+- [konashi AC調光拡張ボード (YE-EX003)](YE-EX003.pdf)
+- [konashi Grove拡張ボード (YE-EX004)](YE-EX004.pdf)
