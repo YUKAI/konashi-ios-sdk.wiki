@@ -18,5 +18,8 @@
 # Eagleデータ
 TODO
 
+# Fritzingデータ
+TODO
+
 # 3次元形状データ
 TODO
