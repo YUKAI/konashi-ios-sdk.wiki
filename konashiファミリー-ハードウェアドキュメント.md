@@ -5,7 +5,7 @@
 ## konashi
 - [konashi - フィジカルコンピューティングツールキット (YE-WPC001)](konashi_manual.pdf)
 - [konashi 2.0 - フィジカルコンピューティングツールキット (YE-WPC002)](konashi2_manual.pdf)
-
+- [konashi 3.0 - フィジカルコンピューティングツールキット (YE-WPC003)](https://github.com/YUKAI/konashi-ios-sdk/wiki/konashi3.0-ハードウェアドキュメント)
 ## koshian
 - koshian: [マクニカ Mpression ソリューション サイト](http://www.m-pression.com/ja/solutions/boards/koshian) を参照ください。
 
